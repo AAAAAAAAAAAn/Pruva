@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description" content="Pruva Atlası’nın amacını öğren ve site haritasına göz at." />
+    <title>Pruva Atlası | Hakkımızda</title>
+    <script src="js/tema.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="atla" href="#icerik">İçeriğe geç</a>
+    <!-- Üst menü ve tema -->
+    <header>
+      <a href="index.html" class="siteAdı">Pruva Atlası</a>
+      <nav aria-label="Ana menü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="gemiler.html">Gemiler</a>
+        <a aria-current="page" href="hakkimizda.html">Hakkımızda</a>
+        <a href="kaynak.html">Kaynaklar</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <button id="tema" onclick="temaDegistir()" aria-label="Açık ve koyu tema arasında geçiş yap">
+        <img class="simge ay" src="images/icons/moon.png" alt="">
+        <img class="simge güneş" src="images/icons/sun.png" alt="">
+      </button>
+    </header>
+
+    <!-- Bu sayfaya ait ana içerik -->
+    <main id="icerik" tabindex="-1">
+      <section id="hakkimizda">
+        <div>
+          <h1>Hakkımızda</h1>
+          <p>Pruva Atlası, deniz yolculuğuna meraklı herkes için hazırlanmış Türkçe bir gemi kataloğu. 1912’deki Titanic ile bugünün dev yolcu gemileri arasında bir yüzyılda nelerin değiştiğini fotoğraflardan takip edebilirsin.</p>
+          <p>Transatlantikler okyanusun iki yakası arasında yolcu taşımak için, kruvaziyerler ise seyahatin kendisini tatil hâline getirmek için tasarlanır. Katalogda 1960’lardan önce sefere başlayanları tarihî gemiler olarak ayırdık.</p>
+          <a href="gemiler.html">Gemileri incele</a>
+        </div>
+        <img src="images/about.jpg" alt="Queen Mary 2’nin ahşap kaplamalı salonu">
+      </section>
+    </main>
+
+    <!-- Site haritası ve alt bilgi -->
+    <footer>
+      <div class="direktör" id="harita">
+        <section>
+          <h2>Pruva Atlası</h2>
+          <p>Tarihî transatlantiklerden modern kruvaziyerlere, dokuz yolcu gemisinin hikâyesi.</p>
+          <a href="iletisim.html">İletişim →</a>
+        </section>
+        <section>
+          <h2>Site haritası</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="gemiler.html">Gemiler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="kaynak.html">Kaynaklar</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="telif">© 2026 Pruva Atlası</div>
+    </footer>
+  </body>
+</html>
